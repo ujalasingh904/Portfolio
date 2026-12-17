@@ -10,4 +10,4 @@ Use Node.js 26. Run `npm ci` and `npm start`, then visit http://127.0.0.1:4173. 
 
 Run `npm run build` and serve `dist/` as a static directory. The Vercel configuration selects a static build. The site needs no environment variables or email service.
 
-Content and links live in `site/index.html`. The stylesheet, fonts, public résumé, scene and fallback art are under `site/`. The build copies the pinned Three.js and Lucide distributions locally. No third-party runtime requests are needed.
+Content and links live in `site/index.html`. The stylesheet, fonts, public résumé, scene and fallback art are under `site/`. The build copies the pinned Three.js, Simple Icons and Lucide distributions locally. No third-party runtime requests are needed.

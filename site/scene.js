@@ -11,7 +11,7 @@ scene.add(rig);
 const camera = new T.OrthographicCamera(-4, 4, 3.5, -3.5, 0.1, 70);
 camera.position.set(0, 7.55, 19);
 camera.lookAt(0, 2.05, 0.67);
-const key = new T.DirectionalLight(0xfff8ea, 2.12);
+const key = new T.DirectionalLight(0xfff9f6, 2.12);
 key.position.set(-5, 10, 5);
 key.castShadow = true;
 Object.assign(key.shadow.camera, {
@@ -24,14 +24,14 @@ Object.assign(key.shadow.camera, {
 });
 key.shadow.mapSize.set(1024, 1024);
 key.shadow.normalBias = 0.014;
-const rim = new T.DirectionalLight(0xc3fff8, 1.6);
+const rim = new T.DirectionalLight(0x84eaff, 2.6);
 rim.position.set(3, 5, -6);
 scene.add(key, rim, new T.HemisphereLight(0xf3ffff, 0xb4ceca, 1.69));
-const ivory = 0xeeeade,
+const ivory = 0xf5f6ff,
   edge = 0xb7bcb5,
-  grey = 0x808d88,
+  grey = 0x667389,
   ink = 0x243430,
-  mint = 0x14c891;
+  mint = 0x22efb3;
 const materials = new Map(),
   shapes = new Map();
 function box(x, y, z, w, h, d, r, color, group = rig) {
@@ -83,7 +83,7 @@ shadow(2.1, 2.34, 1.42, 2, 0.48);
 // Case, vents and front panel
 box(0, 0.22, 0, 3.16, 0.38, 2.44, 0.11, grey);
 box(0, 0.36, 0, 3.32, 0.22, 2.56, 0.07, edge);
-box(0, 2.27, -0.32, 3.47, 3.65, 2.16, 0.24, 0xd4d6ca);
+box(0, 2.27, -0.32, 3.47, 3.65, 2.16, 0.24, 0xc8d4e4);
 box(0, 2.28, 0.73, 3.47, 3.53, 0.12, 0.05, grey);
 box(0, 2.27, 1.05, 3.62, 3.76, 0.6, 0.19, ivory);
 for (let i = 0; i < 12; i++) {
@@ -245,13 +245,40 @@ function resize() {
 }
 new ResizeObserver(resize).observe(stage);
 resize();
+let px = 0,
+  py = 0,
+  lookX = 0,
+  lookY = 0,
+  spin = 0,
+  skillTime = 0,
+  travel = 0;
+window.addEventListener(
+  "pointermove",
+  (e) => {
+    if (e.pointerType !== "mouse") return;
+    px = (e.clientX / innerWidth) * 2 - 1;
+    py = (e.clientY / innerHeight) * 2 - 1;
+  },
+  { passive: true },
+);
+document.addEventListener("skill", () => {
+  skillTime = performance.now();
+});
 function draw(time) {
   if (!active || time - last < 33) return;
   const idle = !reduced.matches && start == null;
+  lookX += ((idle ? px : 0) - lookX) * 0.1;
+  lookY += ((idle ? py : 0) - lookY) * 0.1;
+  const dock = Number(stage.style.getPropertyValue("--dock"));
+  const high = idle && time - skillTime < 420;
   const blink = idle && time % 4200 > 4030;
-  const code = mood + "-" + blink;
+  const glance = Math.round(lookX * 9) * 5;
+  const code = [mood, blink, glance, high].join("-");
   if (code !== oldFace) {
-    face(blink, 0);
+    const previous = mood;
+    if (high) mood = 1;
+    face(blink, glance);
+    mood = previous;
     oldFace = code;
   } else if (
     !idle &&
@@ -262,7 +289,26 @@ function draw(time) {
     return;
   last = time;
   angle += (goal - angle) * (reduced.matches ? 1 : 0.18);
-  rig.rotation.y = angle + (idle ? 0.032 * Math.sin(time * 0.00083) : 0);
+  const small = dock > 0.93;
+  if (renderer.shadowMap.enabled === small) {
+    renderer.shadowMap.enabled = !small;
+    renderer.setPixelRatio(small ? 0.55 : Math.min(devicePixelRatio, 1.75));
+  }
+  travel +=
+    ((reduced.matches ? 0 : dock * 2 * Math.PI) - travel) *
+    (reduced.matches ? 1 : 0.14);
+  spin += (scrollY - spin) * 0.14;
+  rig.rotation.y =
+    angle +
+    travel +
+    (idle
+      ? 0.064 * Math.sin(time * 0.00091) +
+        lookX * 0.3 +
+        Math.sin(spin * 0.005) * dock * 0.55
+      : 0);
+  rig.rotation.x = idle ? lookY * 0.115 + Math.sin(dock * Math.PI) * 0.23 : 0;
+  rig.position.y = idle ? Math.sin(time * 0.00185) * 0.072 : 0;
+  rig.rotation.z = idle ? -0.02 * lookX : 0;
   renderer.render(scene, camera);
 }
 draw(0);

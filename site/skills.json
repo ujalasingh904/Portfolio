@@ -1,0 +1,162 @@
+{
+  "Frontend": [
+    ["React", "react", "Reusable UI components, hooks and shared state."],
+    [
+      "Next.js",
+      "nextdotjs",
+      "Routing and full-stack web interfaces for AssetFlow."
+    ],
+    ["TypeScript", "typescript", "Typed components and API contracts."],
+    [
+      "JavaScript",
+      "javascript",
+      "Browser events, asynchronous requests and server logic."
+    ],
+    ["HTML", "html5", "Semantic pages and accessible forms."],
+    ["CSS", "css", "Responsive layouts, motion and 3D transforms."],
+    [
+      "Tailwind",
+      "tailwindcss",
+      "Responsive styling and consistent design tokens."
+    ],
+    ["Redux Toolkit", "redux", "Centralized application state."],
+    ["Zustand", "~boxes", "Shared conversations and messages in the chat app."],
+    [
+      "React Router",
+      "reactrouter",
+      "Client-side navigation and nested routes."
+    ],
+    ["Bootstrap", "bootstrap", "Responsive grids and reusable controls."],
+    ["shadcn/ui", "shadcnui", "Composable interface components."],
+    ["Framer Motion", "framer", "Transitions and animated React layouts."],
+    [
+      "TanStack Query",
+      "reactquery",
+      "Remote data fetching and caching in Blogverse."
+    ],
+    [
+      "Three.js",
+      "threedotjs",
+      "The interactive computer and lighting on this page."
+    ],
+    ["Leaflet", "leaflet", "Interactive maps and location markers."]
+  ],
+  "Backend": [
+    ["Node.js", "nodedotjs", "JavaScript APIs for publishing and messaging."],
+    ["Express", "express", "HTTP routing, validation and middleware."],
+    ["Python", "python", "Backend services and automation."],
+    ["FastAPI", "fastapi", "AssetFlow loan and inventory endpoints."],
+    [
+      "PostgreSQL",
+      "postgresql",
+      "Exclusion constraints to prevent conflicting bookings."
+    ],
+    ["MongoDB", "mongodb", "Documents for users, articles and conversations."],
+    [
+      "MySQL",
+      "mysql",
+      "Relational data and queries for school management APIs."
+    ],
+    ["SQL", "~database", "Joins, constraints, aggregation and indexes."],
+    ["Socket.io", "socketdotio", "Live chat event delivery."],
+    [
+      "REST APIs",
+      "~network",
+      "Resource design, HTTP errors and client integration."
+    ],
+    [
+      "SQLAlchemy",
+      "sqlalchemy",
+      "Relational models and transaction management."
+    ],
+    ["Mongoose", "mongoose", "Schema validation for MongoDB."],
+    ["Alembic", "~history", "Versioned database migrations."],
+    ["Pydantic", "pydantic", "Request and response data validation."],
+    ["JWT", "jsonwebtokens", "Token-based authentication."],
+    [
+      "C++",
+      "cplusplus",
+      "Data structures, algorithms and competitive programming."
+    ]
+  ],
+  "AI & data": [
+    [
+      "LLM evaluation",
+      "~brain-circuit",
+      "Compare responses against rubrics for accuracy and instruction following."
+    ],
+    [
+      "Annotation QA",
+      "~list-checks",
+      "Review labeled examples for consistent guideline use."
+    ],
+    [
+      "Code review",
+      "~code-xml",
+      "Find logic errors and test edge cases in generated code."
+    ],
+    [
+      "Gemini API",
+      "googlegemini",
+      "Match equipment to requests and draft maintenance notes in AssetFlow."
+    ],
+    [
+      "RLHF",
+      "~thumbs-up",
+      "Rank pairs of model responses and explain preferences."
+    ],
+    [
+      "RLVR",
+      "~test-tubes",
+      "Review technical answers against verifiable criteria."
+    ],
+    [
+      "Fact checking",
+      "~scan-search",
+      "Identify hallucinations and unsupported technical claims."
+    ],
+    [
+      "Data labeling",
+      "~tags",
+      "Classify content using project-specific taxonomies."
+    ],
+    [
+      "Failure analysis",
+      "~bug",
+      "Group recurring errors to explain why a model fell short."
+    ],
+    [
+      "Team leadership",
+      "~users",
+      "Led 20+ contributors across 15+ AI evaluation projects."
+    ],
+    ["Google Sheets", "googlesheets", "Track assignments and review progress."],
+    [
+      "Documentation",
+      "~notebook-pen",
+      "Record evaluation decisions and reproducible examples."
+    ]
+  ],
+  "Cloud & tools": [
+    ["Git", "git", "Version control and branching."],
+    ["GitHub", "github", "Repositories, pull requests and code review."],
+    ["Docker", "docker", "Reproducible local environments."],
+    ["Postman", "postman", "Exercise API requests and inspect responses."],
+    ["Firebase", "firebase", "User authentication and identity verification."],
+    ["Supabase", "supabase", "Hosted PostgreSQL for AssetFlow."],
+    ["Vercel", "vercel", "Web deployments and previews."],
+    ["VS Code", "~square-terminal", "Editing and debugging applications."],
+    ["Clerk", "clerk", "Sign-in and user sessions in Blogverse."],
+    ["Cloudinary", "cloudinary", "Store and deliver equipment photos."],
+    [
+      "Razorpay",
+      "razorpay",
+      "Checkout and payment confirmation for late fees."
+    ],
+    ["ImageKit", "~image", "Article image uploads in Blogverse."],
+    ["OAuth", "~key-round", "Third-party sign-in flows."],
+    ["Render", "render", "Hosted backend applications."],
+    ["Railway", "railway", "Deploy web services."],
+    ["Stripe", "stripe", "Payment integration."]
+  ]
+}

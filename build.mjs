@@ -1,8 +1,32 @@
-import { cpSync, copyFileSync, readFileSync, existsSync } from "node:fs";
+import {
+  writeFileSync,
+  cpSync,
+  copyFileSync,
+  readFileSync,
+  existsSync,
+} from "node:fs";
 import { createServer } from "node:http";
 import { extname } from "node:path";
 function build() {
   cpSync("site", "dist", { recursive: true });
+  const groups = JSON.parse(readFileSync("site/skills.json", "utf8"));
+  const icons = {};
+  for (const [, slug] of Object.values(groups).flat()) {
+    if (slug.startsWith("~")) continue;
+    const filename = "node_modules/simple-icons/icons/" + slug + ".svg";
+    if (!existsSync(filename)) throw Error(filename);
+    icons[slug] = readFileSync(filename, "utf8").replace(
+      "<svg ",
+      '<svg aria-hidden="true" fill="currentColor" ',
+    );
+  }
+  writeFileSync(
+    "dist/stack.js",
+    "const groups=" +
+      JSON.stringify(groups) +
+      ",logos=" +
+      JSON.stringify(icons),
+  );
   const copy = (from, name) =>
     copyFileSync("node_modules/" + from, "dist/" + name);
   for (const file of ["three.module.min.js", "three.core.min.js"])
