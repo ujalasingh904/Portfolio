@@ -4,7 +4,7 @@ A static portfolio with an interactive Three.js desktop computer. Drag or use th
 
 ## Development
 
-Use Node.js 20 or newer. Run `npm ci` and `npm start`, then visit http://127.0.0.1:4173. Reload to pick up edits.
+Use Node.js 26. Run `npm ci` and `npm start`, then visit http://127.0.0.1:4173. Reload to pick up edits.
 
 ## Deployment
 
