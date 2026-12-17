@@ -171,9 +171,29 @@ function positionComputer() {
   p = p * p * (3 - 2 * p);
   if (motion.matches) p = +(p > 0.8);
   const width = Math.min(innerWidth * 0.126, 166);
-  const dock = compact ? Math.max(78, width) : width;
+  // Fit the desktop companion into the page gutter. On small screens
+  // fade it behind the page when a text or control region crosses it.
+  const gutter = document.querySelector(".intro").getBoundingClientRect().left;
+  const dock = compact ? 78 : Math.min(width, Math.max(56, gutter));
+  const occupied =
+    (p > 0.06 && p < 0.98) ||
+    (p >= 0.98 &&
+      (compact || gutter < 60) &&
+      Array.from(
+        document.querySelectorAll(
+          "p,li,a,button:not(#computer),summary,h2,h3,.interests,.job strong,.degree,.readout",
+        ),
+      ).some((el) => {
+        const r = el.getBoundingClientRect();
+        return (
+          r.right > innerWidth - dock - 12 &&
+          r.top < innerHeight &&
+          r.bottom > innerHeight - dock - 15
+        );
+      }));
+  computer.classList.toggle("behind", occupied);
   const scale = 1 - p * (1 - dock / rect.width);
-  const x = rect.left + (innerWidth - dock - 8 - rect.left) * p;
+  const x = rect.left + (innerWidth - dock - 1 - rect.left) * p;
   const y = rect.top + (innerHeight - dock / 1.19 - 12 - rect.top) * p;
   computer.style.width = rect.width + "px";
   computer.style.height = rect.height + "px";

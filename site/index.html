@@ -16,34 +16,29 @@
     <script src="lucide.js" defer></script>
     <script defer src="stack.js"></script>
     <script defer src="main.js"></script>
+    <script defer src="field.js"></script>
   </head>
   <body id="top">
     <button
       id="computer"
       aria-label="3D computer. Drag or use arrow keys to turn, Home to reset, click to change expression."
     ></button>
-    <div id="sky" aria-hidden="true"></div>
+    <div id="sky" aria-hidden="true"><canvas id="field"></canvas></div>
     <header>
       <div class="wrap bar">
-        <a target="_blank" rel="noopener noreferrer" href="#top" class="brand"
+        <a href="#top" class="brand"
           ><img src="mark.svg" alt="" width="38" height="38" />Ujala Singh</a
         >
         <nav id="nav">
-          <a target="_blank" rel="noopener noreferrer" href="#stack">Stack</a
-          ><a target="_blank" rel="noopener noreferrer" href="#work">Work</a
-          ><a target="_blank" rel="noopener noreferrer" href="#experience"
-            >Experience</a
-          ><a target="_blank" rel="noopener noreferrer" href="#about">About</a>
+          <a href="#stack">Stack</a><a href="#work">Work</a
+          ><a href="#experience">Experience</a><a href="#education">Education</a
+          ><a href="#about">About</a>
         </nav>
         <div class="tools">
           <button id="theme" aria-label="Toggle dark mode">
             <i data-lucide="moon"></i>
           </button>
-          <a
-            target="_blank"
-            rel="noopener noreferrer"
-            class="pill small"
-            href="#contact"
+          <a class="pill small" href="#contact"
             >Let’s talk <i data-lucide="arrow-up-right"></i
           ></a>
           <button
@@ -76,11 +71,7 @@
               I led 20+ people across 15+ evaluation projects.
             </p>
             <div class="actions">
-              <a
-                target="_blank"
-                rel="noopener noreferrer"
-                class="pill"
-                href="#work"
+              <a class="pill" href="#work"
                 >View work <i data-lucide="arrow-down"></i></a
               ><a
                 target="_blank"
@@ -233,69 +224,165 @@
         <small>02 / Career</small>
         <h2>Experience<span>.</span></h2>
         <div class="job">
-          <time>May – Nov 2026</time>
           <div>
+            <time>May – Nov 2026</time>
             <h3>Ethara AI</h3>
             <strong>Software Engineer</strong>
           </div>
-          <p>
-            I evaluated AI-generated code, compared model responses and flagged
-            unsupported claims. I led 20+ contributors across 15+ projects. Our
-            team finished in the department’s top 10 out of 40.
-          </p>
-        </div>
-        <div class="job">
-          <time>Feb – Mar 2025</time>
           <div>
-            <h3>Xzayogn</h3>
-            <strong>Frontend Developer Intern</strong>
+            <p>
+              I worked on the part of AI training where someone has to decide
+              which answer is better and explain why. For coding tasks, that
+              meant looking past a convincing explanation to find the input that
+              would break the solution.
+            </p>
+            <ul>
+              <li>
+                Compared model responses against rubrics for correctness, safety
+                and instruction following in RLHF and RLVR projects.
+              </li>
+              <li>
+                Documented unsupported claims and edge cases, then reviewed
+                annotations for consistency across contributors.
+              </li>
+              <li>
+                Assigned work and audited quality for 20+ contributors across
+                15+ projects. We moved from the bottom three to the top 10 among
+                40 teams.
+              </li>
+            </ul>
           </div>
-          <p>
-            I turned product layouts into 10+ responsive pages with React,
-            TypeScript and Tailwind CSS.
-          </p>
         </div>
         <div class="job">
-          <time>Aug – Sep 2024</time>
           <div>
+            <time>Feb – Mar 2025 · Remote</time>
+            <h3>Xzayogn</h3>
+            <strong>Frontend Web Developer Intern</strong>
+          </div>
+          <div>
+            <p>
+              I built 10+ responsive pages for the company’s demo application
+              from the product team’s layouts.
+            </p>
+            <ul>
+              <li>
+                Implemented pages and dashboard cards in React, TypeScript and
+                Tailwind CSS.
+              </li>
+              <li>
+                Checked spacing, alignment and component behavior against the
+                designs at different screen sizes.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="job">
+          <div>
+            <time>Aug – Sep 2024 · Remote</time>
             <h3>MNNLR</h3>
             <strong>Full-Stack Developer Intern</strong>
           </div>
-          <p>
-            I built the interface and integrated authentication for a
-            ServiceNow-based application used by 500+ people at Man Need New
-            Life Resources.
-          </p>
+          <div>
+            <p>
+              At Man Need New Life Resources, I built the user interface from
+              scratch for a ServiceNow-based application serving 500+ users.
+            </p>
+            <ul>
+              <li>
+                Connected the interface to authentication workflows so users
+                could sign in and access the application.
+              </li>
+              <li>
+                Maintained frontend and backend modules with MongoDB, Express,
+                React and Node.js. The team reported a 30% improvement in
+                overall efficiency.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="education" class="wrap block">
+        <small>03 / Academic background</small>
+        <h2>Education<span>.</span></h2>
+        <div class="degree">
+          <div>
+            <time>Aug 2022 – Jul 2026</time>
+            <h3>GD Goenka University</h3>
+            <p>B.Tech in Computer Science and Engineering</p>
+            <div class="place">
+              <i data-lucide="map-pin"></i>Gurugram, Haryana, India
+            </div>
+          </div>
+          <div class="grade">
+            <i data-lucide="graduation-cap"></i><b>9.02</b>CGPA
+          </div>
+        </div>
+        <div class="honors">
+          <div>
+            <i data-lucide="award"></i>
+            <h3>Merit scholarship</h3>
+            <p>
+              Earned a university scholarship for academic performance in both
+              my first and second years.
+            </p>
+          </div>
+          <div>
+            <i data-lucide="trophy"></i>
+            <h3>Third place</h3>
+            <p>
+              Placed third in my university’s internal round of the 2024 Smart
+              India Hackathon.
+            </p>
+          </div>
         </div>
       </section>
       <section id="about" class="wrap block">
-        <small>03 / About</small>
-        <h2>Beyond the screen<span>.</span></h2>
+        <small>04 / About me</small>
+        <h2>Hi, I’m Ujala<span>.</span></h2>
         <div class="bio">
-          <p>
-            I’m Ujala, a computer science graduate from GD Goenka University in
-            Gurugram. I like problems where a small technical decision changes
-            someone’s experience, like whether a booking they just made actually
-            holds.
-          </p>
-          <p>
-            I’ve solved
-            <a
-              target="_blank"
-              rel="noopener noreferrer"
-              href="https://leetcode.com/u/ujalasingh904/"
-              >600+ problems on LeetCode</a
-            >
-            and placed third in my university’s internal Smart India Hackathon
-            in 2024. Away from my laptop, I’m usually reading, learning Spanish
-            or playing badminton.
-          </p>
+          <div>
+            <p>
+              I’m a full-stack developer from Gurugram. My first two internships
+              took me from building login flows to getting the details of a
+              dashboard right on a phone. At Ethara AI, I got to look at code
+              from the other side, reviewing solutions written by AI models.
+            </p>
+            <p>
+              One question I keep coming back to is
+              <em>“When would this fail?”</em> When I built AssetFlow on my own,
+              I tried approving two loans for the same camera at the same time.
+              That’s how I checked whether my database would actually protect
+              the booking.
+            </p>
+          </div>
+          <div>
+            <p>
+              I’ve solved
+              <a href="https://leetcode.com/u/ujalasingh904/"
+                >600+ problems on LeetCode</a
+              >. I also enjoy the part of engineering that happens in
+              conversation, especially explaining a tricky bug or helping
+              teammates agree on what makes a good answer.
+            </p>
+            <p>
+              I speak Hindi and English, and I’m learning Spanish. Away from the
+              keyboard, I’m usually reading, playing cricket or finding someone
+              for a game of badminton.
+            </p>
+            <div class="interests">
+              <span><i data-lucide="book-open"></i>Reading</span
+              ><span><i data-lucide="languages"></i>Spanish</span
+              ><span
+                ><i data-lucide="activity"></i>Cricket &amp; badminton</span
+              >
+            </div>
+          </div>
         </div>
       </section>
     </main>
     <footer id="contact">
       <div class="wrap">
-        <small>04 / Contact</small>
+        <small>05 / Contact</small>
         <h2>Let’s talk<span>.</span></h2>
         <p>Open to full-time software development and AI evaluation roles.</p>
         <div class="mail">
@@ -310,9 +397,7 @@
         </div>
         <div class="end">
           © 2026 Ujala Singh
-          <a target="_blank" rel="noopener noreferrer" href="#top"
-            >Back to top <i data-lucide="arrow-up"></i
-          ></a>
+          <a href="#top">Back to top <i data-lucide="arrow-up"></i></a>
         </div>
       </div>
     </footer>
