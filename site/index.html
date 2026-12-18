@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ujala Singh — Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Full-stack developer in Gurugram, India. Explore Ujala Singh’s web applications, AI evaluation work and engineering experience."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="importmap">
+      { "imports": { "three": "./three.module.min.js" } }
+    </script>
+    <script src="lucide.js" defer></script>
+    <script defer src="main.js"></script>
+  </head>
+  <body id="top">
+    <header>
+      <div class="wrap bar">
+        <a href="#top" class="brand"
+          ><img src="mark.svg" alt="" width="38" height="38" />Ujala Singh</a
+        >
+        <nav id="nav">
+          <a href="#work">Work</a><a href="#experience">Experience</a
+          ><a href="#about">About</a>
+        </nav>
+        <div class="tools">
+          <button id="theme" aria-label="Toggle dark mode">
+            <i data-lucide="moon"></i>
+          </button>
+          <a class="pill small" href="#contact"
+            >Let’s talk <i data-lucide="arrow-up-right"></i
+          ></a>
+          <button
+            id="menu"
+            aria-controls="nav"
+            aria-expanded="false"
+            aria-label="Menu"
+          >
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap intro">
+          <div class="copy">
+            <div class="status"><b></b>Available for work</div>
+            <h1>Ujala Singh<span>.</span></h1>
+            <div class="role">
+              Full-Stack Developer<span class="caret"></span>
+            </div>
+            <p>
+              I build web apps from the interface to the database, and evaluate
+              how well AI writes code.
+            </p>
+            <div class="actions">
+              <a class="pill" href="#work"
+                >View work <i data-lucide="arrow-down"></i></a
+              ><a class="pill outline" href="Ujala-Singh.pdf" download
+                >Résumé <i data-lucide="download"></i
+              ></a>
+            </div>
+            <div class="social">
+              <a href="https://github.com/ujalasingh904" aria-label="GitHub"
+                ><i data-lucide="github"></i></a
+              ><a
+                href="https://www.linkedin.com/in/ujala-singh-24b2a3264/"
+                aria-label="LinkedIn"
+                ><i data-lucide="linkedin"></i></a
+              ><a href="mailto:singhujala2019@gmail.com" aria-label="Email"
+                ><i data-lucide="mail"></i></a
+              ><em></em><i data-lucide="map-pin"></i>Gurugram, India
+            </div>
+          </div>
+          <div class="art">
+            <button
+              id="computer"
+              aria-label="3D computer. Drag or use arrow keys to turn, Home to reset, click to change expression."
+            ></button>
+            <svg class="spark" viewBox="0 0 30 30" aria-hidden="true">
+              <path
+                id="star"
+                d="M15 0Q16 14 30 15Q16 16 15 30Q14 16 0 15Q14 14 15 0"
+              />
+            </svg>
+            <svg class="spark s2" viewBox="0 0 30 30"><use href="#star" /></svg
+            ><svg class="spark s3" viewBox="0 0 30 30">
+              <use href="#star" />
+            </svg>
+            <div class="hint">
+              <i data-lucide="rotate-3d"></i> Drag to rotate
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="strip">
+        <div class="wrap stack">
+          <small>My stack</small>
+          <b
+            ><svg viewBox="-12 -11 24 22" fill="none" stroke="currentColor">
+              <circle fill="currentColor" r="1.7" />
+              <ellipse rx="11" ry="4.2" />
+              <ellipse rx="11" ry="4.2" transform="rotate(60)" />
+              <ellipse rx="11" ry="4.2" transform="rotate(-60)" /></svg
+            >React</b
+          >
+          <b
+            ><svg viewBox="0 0 32 32">
+              <circle cx="16" cy="16" r="16" />
+              <path
+                d="M10 24V9l16 20M22 8v11"
+                stroke="var(--bg)"
+                fill="none"
+                stroke-width="2"
+              /></svg
+            >Next.js</b
+          >
+          <b
+            ><svg viewBox="0 0 32 32">
+              <rect width="32" height="32" rx="3" />
+              <text x="5" y="27" font-size="21" fill="var(--bg)">TS</text></svg
+            >TypeScript</b
+          >
+          <b
+            ><svg viewBox="0 0 32 34">
+              <path d="M16 0L31 8V26L16 34L1 26V8Z" />
+              <text x="6" y="24" font-size="19" fill="var(--bg)">JS</text></svg
+            >Node.js</b
+          >
+          <b
+            ><svg viewBox="0 0 32 32">
+              <circle cx="16" cy="16" r="16" />
+              <path d="M19 3L7 18H15L12 29L25 13H17Z" fill="var(--bg)" /></svg
+            >FastAPI</b
+          >
+          <b><i data-lucide="database"></i>PostgreSQL</b>
+        </div>
+      </div>
+      <section id="work" class="wrap block">
+        <small>01 / Projects</small>
+        <h2>Selected work<span>.</span></h2>
+        <div class="projects">
+          <article class="featured">
+            <div class="demo">
+              <div class="app">
+                <strong><i data-lucide="boxes"></i> AssetFlow AI</strong>
+                <hr />
+                <small>Equipment loans</small>
+                <div><i data-lucide="camera"></i>Camera kit <b>On loan</b></div>
+                <div>
+                  <i data-lucide="laptop"></i>MacBook Pro <b>Available</b>
+                </div>
+                <div><i data-lucide="mic"></i>Studio mic <b>Available</b></div>
+              </div>
+            </div>
+            <div>
+              <small>Next.js / FastAPI / PostgreSQL</small>
+              <h3>AssetFlow AI</h3>
+              <p>
+                What happens when two people reserve the same camera at once? I
+                built an equipment lending system that handles that race in
+                PostgreSQL and helps borrowers find gear through chat.
+              </p>
+              <details>
+                <summary>Engineering notes</summary>
+                <p>
+                  I tested simultaneous approvals against an exclusion
+                  constraint on reservation dates. A partial unique index also
+                  limits each asset to one active checkout. Staff can turn
+                  damage reports into editable maintenance notes, and borrowers
+                  can pay late fees through Razorpay.
+                </p>
+              </details>
+              <a href="https://assettflow.vercel.app"
+                >Open live project <i data-lucide="arrow-up-right"></i
+              ></a>
+            </div>
+          </article>
+          <article>
+            <div class="demo blog"><i data-lucide="feather"></i>Blogverse</div>
+            <small>React / Clerk / ImageKit</small>
+            <h3>Blogverse</h3>
+            <p>
+              A home for writing and saving illustrated posts. I connected image
+              uploads, author accounts and category browsing to a Node.js and
+              MongoDB backend.
+            </p>
+            <a href="https://github.com/ujalasingh904/blog-app"
+              >View source <i data-lucide="arrow-up-right"></i
+            ></a>
+          </article>
+          <article>
+            <div class="demo chat">
+              <i data-lucide="messages-square"></i>Chat App
+            </div>
+            <small>React / Node.js / Socket.io</small>
+            <h3>Real-time chat</h3>
+            <p>
+              A messaging app for one-to-one conversations. I used Socket.io for
+              live delivery and Zustand to keep the selected chat and messages
+              in sync.
+            </p>
+            <a href="https://github.com/ujalasingh904/mern-chat-app"
+              >View source <i data-lucide="arrow-up-right"></i
+            ></a>
+          </article>
+        </div>
+      </section>
+      <section id="experience" class="wrap block">
+        <small>02 / Career</small>
+        <h2>Experience<span>.</span></h2>
+        <div class="job">
+          <time>May – Nov 2026</time>
+          <div>
+            <h3>Ethara AI</h3>
+            <strong>Software Engineer</strong>
+          </div>
+          <p>
+            I evaluated AI-generated code, compared model responses and flagged
+            unsupported claims. I led 20+ contributors across 15+ projects. Our
+            team finished in the department’s top 10 out of 40.
+          </p>
+        </div>
+        <div class="job">
+          <time>Feb – Mar 2025</time>
+          <div>
+            <h3>Xzayogn</h3>
+            <strong>Frontend Developer Intern</strong>
+          </div>
+          <p>
+            I turned product layouts into 10+ responsive pages with React,
+            TypeScript and Tailwind CSS.
+          </p>
+        </div>
+        <div class="job">
+          <time>Aug – Sep 2024</time>
+          <div>
+            <h3>MNNLR</h3>
+            <strong>Full-Stack Developer Intern</strong>
+          </div>
+          <p>
+            I built the interface and integrated authentication for a
+            ServiceNow-based application used by 500+ people at Man Need New
+            Life Resources.
+          </p>
+        </div>
+      </section>
+      <section id="about" class="wrap block">
+        <small>03 / About</small>
+        <h2>Beyond the screen<span>.</span></h2>
+        <div class="bio">
+          <p>
+            I’m Ujala, a computer science graduate from GD Goenka University in
+            Gurugram. I like problems where a small technical decision changes
+            someone’s experience, like whether a booking they just made actually
+            holds.
+          </p>
+          <p>
+            I’ve solved
+            <a href="https://leetcode.com/u/ujalasingh904/"
+              >600+ problems on LeetCode</a
+            >
+            and placed third in my university’s internal Smart India Hackathon
+            in 2024. Away from my laptop, I’m usually reading, learning Spanish
+            or playing badminton.
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <div class="wrap">
+        <small>04 / Contact</small>
+        <h2>Let’s talk<span>.</span></h2>
+        <p>Open to full-time software development and AI evaluation roles.</p>
+        <div class="mail">
+          <a href="mailto:singhujala2019@gmail.com">singhujala2019@gmail.com</a
+          ><button id="copy" aria-label="Copy email">
+            <i data-lucide="copy"></i></button
+          ><output></output>
+        </div>
+        <div class="end">
+          © 2026 Ujala Singh
+          <a href="#top">Back to top <i data-lucide="arrow-up"></i></a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
